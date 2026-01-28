@@ -1,0 +1,14 @@
+{
+    "name": "Incredible Princess Eye Art",
+	"short_name": "Incredible Princess Eye Art",
+	"description": "MakeUp-game for girls.",
+    "icons": [{
+        "src": "library/icons/icon_128_128.png",
+        "sizes": "128x128",
+		"type": "image/png"
+    }],
+	"display": "fullscreen",
+	"orientation": "landscape",
+	"background_color": "#000000",
+	"theme_color": "#000000"
+}
